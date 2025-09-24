@@ -1,0 +1,44 @@
+/* ==== Estilos de la página ==== */
+body {
+  font-family: Arial, sans-serif; /* Fuente general */
+  background: #f0f7ff; /* Fondo azul claro */
+  margin: 0;
+  padding: 20px;
+  color: #333; /* Texto gris oscuro */
+}
+h1 {
+  text-align: center;
+  color: #003366; /* Azul oscuro */
+}
+.container {
+  max-width: 900px; /* Ancho máximo del contenido */
+  margin: auto; /* Centrado */
+  background: #ffffff; /* Fondo blanco */
+  padding: 20px;
+  border-radius: 12px; /* Bordes redondeados */
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.15); /* Sombra ligera */
+}
+label { font-weight: bold; } /* Negrita para etiquetas */
+input, select {
+  padding: 6px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+table {
+  width: 100%; /* Ocupa todo el ancho */
+  border-collapse: collapse; /* Elimina espacios entre celdas */
+  margin-top: 15px;
+}
+th, td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: center;
+}
+th {
+  background: #003366; /* Fondo azul oscuro */
+  color: white;
+}
+.totales {
+  margin-top: 20px;
+  padding: 10px
+}

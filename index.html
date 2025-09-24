@@ -1,0 +1,66 @@
+<!DOCTYPE html> <!-- Declaración del tipo de documento -->
+<html lang="es"> <!-- Lenguaje español -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="js/script.js"></script>
+  
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Webpage</title>
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<head>
+  <meta charset="UTF-8"> <!-- Codificación de caracteres -->
+  <title>Generador de Presupuestos - Componentes Electrónicos</title> <!-- Título de la página -->
+  
+  <!-- Librería jsPDF para exportar a PDF -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  
+  <!-- Link al CSS externo -->
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Generador de Presupuestos - Electrónica</h1>
+
+    <!-- Campo de texto para ingresar el cliente -->
+    <label>Cliente: </label>
+    <input type="text" id="cliente" placeholder="Nombre y Apellido"><br><br>
+
+    <!-- Tabla de productos -->
+    <table>
+      <thead>
+        <tr>
+          <th>Cantidad</th>
+          <th>Producto</th>
+          <th>Precio Unitario</th>
+          <th>Precio</th>
+        </tr>
+      </thead>
+      <tbody id="productos">
+        <!-- Aquí se generarán 5 filas con JavaScript -->
+      </tbody>
+    </table>
+
+    <!-- Sección de totales -->
+    <div class="totales">
+      <p><b>Subtotal:</b> $<span id="subtotal">0</span></p>
+      <p><b>IVA (21%):</b> $<span id="iva">0</span></p>
+      <p><b>Total:</b> $<span id="total">0</span></p>
+      <p><b>Ahora 12 (sin interés):</b> $<span id="ahora12">0</span> x 12 cuotas</p>
+      <p><b>Ahora 18 (75% interés):</b> $<span id="ahora18">0</span> x 18 cuotas</p>
+    </div>
+
+    <!-- Botones -->
+    <button class="btn btn-calcular" id="btnCalcular">Calcular Total</button>
+    <button class="btn btn-imprimir" onclick="window.print()">Imprimir Presupuesto</button>
+    <button class="btn btn-pdf" id="btnPDF">Exportar a PDF</button>
+  </div>
+
+  <!-- Scripts externos -->
+  <script src="../js/productos.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>
